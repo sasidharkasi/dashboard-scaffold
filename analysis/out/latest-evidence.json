@@ -6,7 +6,7 @@
         "vendor": "glean",
         "sourceLabel": "Glean ServiceNow connector about",
         "sourceUrl": "https://docs.glean.com/connectors/native/servicenow/about",
-        "observedDate": "2026-11-30",
+        "observedDate": "2026-12-07",
         "matchedKeywords": [
           "ITSM",
           "itil role",
@@ -18,7 +18,7 @@
         "vendor": "glean",
         "sourceLabel": "Glean ServiceNow connector setup",
         "sourceUrl": "https://docs.glean.com/connectors/native/servicenow/setup",
-        "observedDate": "2026-11-30",
+        "observedDate": "2026-12-07",
         "matchedKeywords": [
           "ITSM",
           "incident table",
@@ -35,7 +35,7 @@
         "vendor": "microsoft",
         "sourceLabel": "Microsoft ServiceNow Knowledge connector deployment",
         "sourceUrl": "https://learn.microsoft.com/en-us/microsoftsearch/servicenow-knowledge-deployment",
-        "observedDate": "2026-11-30",
+        "observedDate": "2026-12-07",
         "matchedKeywords": [
           "ServiceNow Knowledge connector"
         ],
@@ -45,7 +45,7 @@
         "vendor": "glean",
         "sourceLabel": "Glean ServiceNow connector about",
         "sourceUrl": "https://docs.glean.com/connectors/native/servicenow/about",
-        "observedDate": "2026-11-30",
+        "observedDate": "2026-12-07",
         "matchedKeywords": [
           "Knowledge Articles",
           "Service Catalog",
@@ -58,7 +58,7 @@
         "vendor": "glean",
         "sourceLabel": "Glean ServiceNow connector setup",
         "sourceUrl": "https://docs.glean.com/connectors/native/servicenow/setup",
-        "observedDate": "2026-11-30",
+        "observedDate": "2026-12-07",
         "matchedKeywords": [
           "Knowledge Articles",
           "Service Catalog",
@@ -72,7 +72,7 @@
         "vendor": "openai",
         "sourceLabel": "OpenAI ChatGPT release notes",
         "sourceUrl": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
-        "observedDate": "2026-11-30",
+        "observedDate": "2026-12-07",
         "matchedKeywords": [
           "knowledge base"
         ],
@@ -87,7 +87,7 @@
         "vendor": "glean",
         "sourceLabel": "Glean ServiceNow connector about",
         "sourceUrl": "https://docs.glean.com/connectors/native/servicenow/about",
-        "observedDate": "2026-11-30",
+        "observedDate": "2026-12-07",
         "matchedKeywords": [
           "APM Business Applications",
           "sn_apm.apm_user"
@@ -98,7 +98,7 @@
         "vendor": "glean",
         "sourceLabel": "Glean ServiceNow connector setup",
         "sourceUrl": "https://docs.glean.com/connectors/native/servicenow/setup",
-        "observedDate": "2026-11-30",
+        "observedDate": "2026-12-07",
         "matchedKeywords": [
           "APM Business Applications",
           "cmdb_ci_business_app",
@@ -115,7 +115,7 @@
         "vendor": "microsoft",
         "sourceLabel": "Microsoft ServiceNow Knowledge connector deployment",
         "sourceUrl": "https://learn.microsoft.com/en-us/microsoftsearch/servicenow-knowledge-deployment",
-        "observedDate": "2026-11-30",
+        "observedDate": "2026-12-07",
         "matchedKeywords": [
           "Federated Auth",
           "OIDC",
@@ -128,7 +128,7 @@
         "vendor": "microsoft",
         "sourceLabel": "Microsoft connectors overview",
         "sourceUrl": "https://learn.microsoft.com/en-us/microsoftsearch/connectors-overview",
-        "observedDate": "2026-11-30",
+        "observedDate": "2026-12-07",
         "matchedKeywords": [
           "OAuth 2.0"
         ],
@@ -138,7 +138,7 @@
         "vendor": "glean",
         "sourceLabel": "Glean ServiceNow connector about",
         "sourceUrl": "https://docs.glean.com/connectors/native/servicenow/about",
-        "observedDate": "2026-11-30",
+        "observedDate": "2026-12-07",
         "matchedKeywords": [
           "service account",
           "sso"
@@ -149,7 +149,7 @@
         "vendor": "glean",
         "sourceLabel": "Glean ServiceNow connector setup",
         "sourceUrl": "https://docs.glean.com/connectors/native/servicenow/setup",
-        "observedDate": "2026-11-30",
+        "observedDate": "2026-12-07",
         "matchedKeywords": [
           "service account",
           "gleansearch user",
@@ -161,7 +161,7 @@
         "vendor": "glean",
         "sourceLabel": "Glean connector authentication requirements",
         "sourceUrl": "https://docs.glean.com/connectors/connector-auth-requirements",
-        "observedDate": "2026-11-30",
+        "observedDate": "2026-12-07",
         "matchedKeywords": [
           "OAuth 2.0",
           "service account",
@@ -173,7 +173,7 @@
         "vendor": "glean",
         "sourceLabel": "Glean connector health index",
         "sourceUrl": "https://docs.glean.com/connectors/connectors-health-index",
-        "observedDate": "2026-11-30",
+        "observedDate": "2026-12-07",
         "matchedKeywords": [
           "service account"
         ],
@@ -183,7 +183,7 @@
         "vendor": "glean",
         "sourceLabel": "Glean connector settings and visibility",
         "sourceUrl": "https://docs.glean.com/connectors/connectors-settings-visibility",
-        "observedDate": "2026-11-30",
+        "observedDate": "2026-12-07",
         "matchedKeywords": [
           "sso",
           "identity provider"
@@ -194,11 +194,11 @@
         "vendor": "claude",
         "sourceLabel": "Anthropic - Using tools with Claude",
         "sourceUrl": "https://docs.anthropic.com/en/docs/agents-and-tools/tool-use/overview",
-        "observedDate": "2026-11-30",
+        "observedDate": "2026-12-07",
         "matchedKeywords": [
           "identity federation"
         ],
-        "snippet": "e-claude/authentication\\\",\\\"groups\\\":[{\\\"label\\\":\\\"workload identity federation\\\",\\\"path\\\":\\\"/docs/en/manage-claude/workload-identity-federation\\\",\\\"groups\\\":[{\\\"label\\\":\\\"identity providers\\\",\\\"page"
+        "snippet": "rtitle\\\":\\\"app attest\\\"}],\\\"groups\\\":[{\\\"label\\\":\\\"workload identity federation\\\",\\\"path\\\":\\\"/docs/en/manage-claude/workload-identity-federation\\\",\\\"pages\\\":[{\\\"path\\\":\\\"/docs/en/manage-claude/worklo"
       }
     ]
   },
@@ -209,7 +209,7 @@
         "vendor": "microsoft",
         "sourceLabel": "Microsoft ServiceNow Knowledge connector deployment",
         "sourceUrl": "https://learn.microsoft.com/en-us/microsoftsearch/servicenow-knowledge-deployment",
-        "observedDate": "2026-11-30",
+        "observedDate": "2026-12-07",
         "matchedKeywords": [
           "client secret"
         ],
@@ -219,7 +219,7 @@
         "vendor": "glean",
         "sourceLabel": "Glean ServiceNow connector about",
         "sourceUrl": "https://docs.glean.com/connectors/native/servicenow/about",
-        "observedDate": "2026-11-30",
+        "observedDate": "2026-12-07",
         "matchedKeywords": [
           "OAuth application"
         ],
@@ -229,7 +229,7 @@
         "vendor": "glean",
         "sourceLabel": "Glean ServiceNow connector setup",
         "sourceUrl": "https://docs.glean.com/connectors/native/servicenow/setup",
-        "observedDate": "2026-11-30",
+        "observedDate": "2026-12-07",
         "matchedKeywords": [
           "OAuth application",
           "Refresh Token Lifespan",
@@ -241,7 +241,7 @@
         "vendor": "glean",
         "sourceLabel": "Glean connector authentication requirements",
         "sourceUrl": "https://docs.glean.com/connectors/connector-auth-requirements",
-        "observedDate": "2026-11-30",
+        "observedDate": "2026-12-07",
         "matchedKeywords": [
           "OAuth application"
         ],
@@ -256,7 +256,7 @@
         "vendor": "microsoft",
         "sourceLabel": "Microsoft ServiceNow Knowledge connector deployment",
         "sourceUrl": "https://learn.microsoft.com/en-us/microsoftsearch/servicenow-knowledge-deployment",
-        "observedDate": "2026-11-30",
+        "observedDate": "2026-12-07",
         "matchedKeywords": [
           "ACL",
           "access control lists"
@@ -267,7 +267,7 @@
         "vendor": "microsoft",
         "sourceLabel": "Microsoft connectors overview",
         "sourceUrl": "https://learn.microsoft.com/en-us/microsoftsearch/connectors-overview",
-        "observedDate": "2026-11-30",
+        "observedDate": "2026-12-07",
         "matchedKeywords": [
           "ACL"
         ],
@@ -277,7 +277,7 @@
         "vendor": "microsoft",
         "sourceLabel": "Microsoft Copilot connector deployment overview",
         "sourceUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/deployment-overview",
-        "observedDate": "2026-11-30",
+        "observedDate": "2026-12-07",
         "matchedKeywords": [
           "ACL"
         ],
@@ -287,7 +287,7 @@
         "vendor": "microsoft",
         "sourceLabel": "Microsoft Graph connectors API overview",
         "sourceUrl": "https://learn.microsoft.com/en-us/graph/connecting-external-content-connectors-api-overview",
-        "observedDate": "2026-11-30",
+        "observedDate": "2026-12-07",
         "matchedKeywords": [
           "ACL",
           "external groups"
@@ -298,7 +298,7 @@
         "vendor": "glean",
         "sourceLabel": "Glean ServiceNow connector about",
         "sourceUrl": "https://docs.glean.com/connectors/native/servicenow/about",
-        "observedDate": "2026-11-30",
+        "observedDate": "2026-12-07",
         "matchedKeywords": [
           "user_criteria_admin",
           "assignment-based access"
@@ -309,7 +309,7 @@
         "vendor": "glean",
         "sourceLabel": "Glean ServiceNow connector setup",
         "sourceUrl": "https://docs.glean.com/connectors/native/servicenow/setup",
-        "observedDate": "2026-11-30",
+        "observedDate": "2026-12-07",
         "matchedKeywords": [
           "user_criteria_admin",
           "ACL rules"
@@ -320,7 +320,7 @@
         "vendor": "claude",
         "sourceLabel": "Anthropic - About connectors",
         "sourceUrl": "https://support.anthropic.com/en/articles/11175166-about-connectors",
-        "observedDate": "2026-11-30",
+        "observedDate": "2026-12-07",
         "matchedKeywords": [
           "access control"
         ],
@@ -335,7 +335,7 @@
         "vendor": "glean",
         "sourceLabel": "Glean connector monitoring",
         "sourceUrl": "https://docs.glean.com/connectors/connectors-monitoring",
-        "observedDate": "2026-11-30",
+        "observedDate": "2026-12-07",
         "matchedKeywords": [
           "Indexing phase",
           "Items synced",
@@ -347,7 +347,7 @@
         "vendor": "glean",
         "sourceLabel": "Glean connector health index",
         "sourceUrl": "https://docs.glean.com/connectors/connectors-health-index",
-        "observedDate": "2026-11-30",
+        "observedDate": "2026-12-07",
         "matchedKeywords": [
           "Items synced",
           "initial sync"
@@ -358,7 +358,7 @@
         "vendor": "glean",
         "sourceLabel": "Glean connector settings and visibility",
         "sourceUrl": "https://docs.glean.com/connectors/connectors-settings-visibility",
-        "observedDate": "2026-11-30",
+        "observedDate": "2026-12-07",
         "matchedKeywords": [
           "Items synced",
           "initial sync"
@@ -374,7 +374,7 @@
         "vendor": "glean",
         "sourceLabel": "Glean connector monitoring",
         "sourceUrl": "https://docs.glean.com/connectors/connectors-monitoring",
-        "observedDate": "2026-11-30",
+        "observedDate": "2026-12-07",
         "matchedKeywords": [
           "Change rate (items/day)"
         ],
@@ -384,7 +384,7 @@
         "vendor": "glean",
         "sourceLabel": "Glean connector health index",
         "sourceUrl": "https://docs.glean.com/connectors/connectors-health-index",
-        "observedDate": "2026-11-30",
+        "observedDate": "2026-12-07",
         "matchedKeywords": [
           "Crawl rate",
           "health signals"
@@ -395,7 +395,7 @@
         "vendor": "glean",
         "sourceLabel": "Glean connector settings and visibility",
         "sourceUrl": "https://docs.glean.com/connectors/connectors-settings-visibility",
-        "observedDate": "2026-11-30",
+        "observedDate": "2026-12-07",
         "matchedKeywords": [
           "Crawl rate",
           "Change rate (items/day)"
@@ -411,7 +411,7 @@
         "vendor": "glean",
         "sourceLabel": "Glean connector health index",
         "sourceUrl": "https://docs.glean.com/connectors/connectors-health-index",
-        "observedDate": "2026-11-30",
+        "observedDate": "2026-12-07",
         "matchedKeywords": [
           "Connector failure alerts"
         ],
@@ -426,7 +426,7 @@
         "vendor": "microsoft",
         "sourceLabel": "Microsoft Copilot connector deployment overview",
         "sourceUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/deployment-overview",
-        "observedDate": "2026-11-30",
+        "observedDate": "2026-12-07",
         "matchedKeywords": [
           "permission updates"
         ],
@@ -436,7 +436,7 @@
         "vendor": "glean",
         "sourceLabel": "Glean ServiceNow connector setup",
         "sourceUrl": "https://docs.glean.com/connectors/native/servicenow/setup",
-        "observedDate": "2026-11-30",
+        "observedDate": "2026-12-07",
         "matchedKeywords": [
           "sys_audit_delete"
         ],
@@ -446,7 +446,7 @@
         "vendor": "glean",
         "sourceLabel": "Glean crawling deletion",
         "sourceUrl": "https://docs.glean.com/connectors/crawling-deletion",
-        "observedDate": "2026-11-30",
+        "observedDate": "2026-12-07",
         "matchedKeywords": [
           "webhook-based deletion",
           "full crawl cleanup"
@@ -462,7 +462,7 @@
         "vendor": "microsoft",
         "sourceLabel": "Microsoft ServiceNow Knowledge connector deployment",
         "sourceUrl": "https://learn.microsoft.com/en-us/microsoftsearch/servicenow-knowledge-deployment",
-        "observedDate": "2026-11-30",
+        "observedDate": "2026-12-07",
         "matchedKeywords": [
           "full crawl",
           "incremental crawl frequency",
@@ -474,7 +474,7 @@
         "vendor": "microsoft",
         "sourceLabel": "Microsoft connectors overview",
         "sourceUrl": "https://learn.microsoft.com/en-us/microsoftsearch/connectors-overview",
-        "observedDate": "2026-11-30",
+        "observedDate": "2026-12-07",
         "matchedKeywords": [
           "full crawl"
         ],
@@ -484,7 +484,7 @@
         "vendor": "microsoft",
         "sourceLabel": "Microsoft Copilot connector deployment overview",
         "sourceUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/deployment-overview",
-        "observedDate": "2026-11-30",
+        "observedDate": "2026-12-07",
         "matchedKeywords": [
           "full crawl"
         ],
@@ -494,7 +494,7 @@
         "vendor": "glean",
         "sourceLabel": "Glean connector monitoring",
         "sourceUrl": "https://docs.glean.com/connectors/connectors-monitoring",
-        "observedDate": "2026-11-30",
+        "observedDate": "2026-12-07",
         "matchedKeywords": [
           "incremental crawl"
         ],
@@ -504,7 +504,7 @@
         "vendor": "glean",
         "sourceLabel": "Glean connector health index",
         "sourceUrl": "https://docs.glean.com/connectors/connectors-health-index",
-        "observedDate": "2026-11-30",
+        "observedDate": "2026-12-07",
         "matchedKeywords": [
           "full crawl",
           "incremental crawl"
@@ -515,7 +515,7 @@
         "vendor": "glean",
         "sourceLabel": "Glean crawling frequency",
         "sourceUrl": "https://docs.glean.com/connectors/crawling-frequency",
-        "observedDate": "2026-11-30",
+        "observedDate": "2026-12-07",
         "matchedKeywords": [
           "refresh rates"
         ],
@@ -525,7 +525,7 @@
         "vendor": "glean",
         "sourceLabel": "Glean crawling deletion",
         "sourceUrl": "https://docs.glean.com/connectors/crawling-deletion",
-        "observedDate": "2026-11-30",
+        "observedDate": "2026-12-07",
         "matchedKeywords": [
           "full crawl",
           "refresh rates"
@@ -536,7 +536,7 @@
         "vendor": "glean",
         "sourceLabel": "Glean connector settings and visibility",
         "sourceUrl": "https://docs.glean.com/connectors/connectors-settings-visibility",
-        "observedDate": "2026-11-30",
+        "observedDate": "2026-12-07",
         "matchedKeywords": [
           "incremental crawl"
         ],
@@ -551,7 +551,7 @@
         "vendor": "microsoft",
         "sourceLabel": "Microsoft ServiceNow Knowledge connector deployment",
         "sourceUrl": "https://learn.microsoft.com/en-us/microsoftsearch/servicenow-knowledge-deployment",
-        "observedDate": "2026-11-30",
+        "observedDate": "2026-12-07",
         "matchedKeywords": [
           "staged rollout",
           "limited audience"
@@ -562,7 +562,7 @@
         "vendor": "glean",
         "sourceLabel": "Glean connector monitoring",
         "sourceUrl": "https://docs.glean.com/connectors/connectors-monitoring",
-        "observedDate": "2026-11-30",
+        "observedDate": "2026-12-07",
         "matchedKeywords": [
           "test groups",
           "visibility controls"
@@ -573,7 +573,7 @@
         "vendor": "glean",
         "sourceLabel": "Glean connector settings and visibility",
         "sourceUrl": "https://docs.glean.com/connectors/connectors-settings-visibility",
-        "observedDate": "2026-11-30",
+        "observedDate": "2026-12-07",
         "matchedKeywords": [
           "test groups",
           "visibility controls"
